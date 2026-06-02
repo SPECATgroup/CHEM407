@@ -7,9 +7,9 @@ For the exercises with CP2KLab:
 * Please create an account on https://lab.cp2k.com by clicking on "Sign up".
 * Fill out the form using your CAU stu email address.
 
-# Further examplary exercises 
+# Further exemplary exercises 
 
-Further examplary exercises can be found on
+Further exemplary exercises can be found on
 
 * https://github.com/cp2k/cp2k-examples: Repository referring to https://pubs.acs.org/doi/10.1021/acs.jpcb.5c05851.
 * https://github.com/cpignedoli/MMM-2026: Especially exercises 4 and 5 are referring to CP2KLab.
