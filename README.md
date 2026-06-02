@@ -1,15 +1,15 @@
 # CHEM407 Teaching Environment 2026
 
-# Exercises with CP2KLab
+# Hands-on exercises with CP2KLab
 
-For the exercises with CP2KLab:
+For the hands-on exercises with CP2KLab:
 
 * Please create an account on https://lab.cp2k.com by clicking on "Sign up".
 * Fill out the form using your CAU stu email address.
 
-# Further exemplary exercises 
+# Further exemplary hands-on exercises 
 
-Further exemplary exercises can be found on
+Further exemplary hands-on exercises can be found on
 
 * https://github.com/cp2k/cp2k-examples: Repository referring to https://pubs.acs.org/doi/10.1021/acs.jpcb.5c05851.
 * https://github.com/cpignedoli/MMM-2026: Especially exercises 4 and 5 are referring to CP2KLab.
